@@ -1,0 +1,513 @@
+a|ə|冠詞|一個|放在單數名詞前，表示「一個、某一個」。後面的字以母音發音開頭時改用 an。|I want a mango.|我想要一顆芒果。|an:用在母音前
+about|əˈbaʊt|介系詞、副詞|關於；大約|說明主題是「關於什麼」；放在數字前表示「大約」。|This book is about the game.|這本書是關於這個遊戲的。|
+above|əˈbʌv|介系詞、副詞|在……上面|位置比某物高；排名比某人高也用這個字。|The chart is above the table.|圖表在表格上面。|
+action|ˈækʃən|名詞|動作；行動|做出來的一件事。|Every action is saved.|每個動作都會存下來。|actions
+adjust|əˈdʒʌst|動詞|調整|做小幅度的改變，讓結果更好。|The engine adjusts itself after each game.|引擎每局之後都會調整自己。|adjusts,adjusted,adjusting
+after|ˈæftɚ|介系詞、連接詞|在……之後|表示時間或順序在後面。|Review the day after you close.|收攤之後檢討這一天。|
+again|əˈgɛn|副詞|再一次|同一件事又做一次。|Try again.|再試一次。|
+against|əˈgɛnst|介系詞|對抗；與……對戰|和某人比賽時用 play against。|I played against my friend.|我和朋友對戰。|
+aim|em|動詞、名詞|瞄準；目標|對準某個位置，或指想達到的目標。|My aim is to sell everything.|我的目標是全部賣光。|aims,aimed,aiming
+album|ˈælbəm|名詞|相簿；圖鑑|收集圖片的本子。|My album has thirty pictures.|我的圖鑑有三十張圖。|albums
+all|ɔl|限定詞、代名詞|全部；所有|整個範圍，一個都不少。|All the puzzles are solved.|所有題目都解開了。|
+almost|ˈɔlˌmost|副詞|幾乎；差一點|很接近但還沒到。|I almost won.|我差一點就贏了。|
+already|ɔlˈrɛdi|副詞|已經|事情比現在更早就發生了。|You have already solved this puzzle.|你已經解過這一題了。|
+also|ˈɔlso|副詞|也；還|補充另一件同樣的事。|This tap also helps the next customer.|這一次點擊也能幫到下一位客人。|
+always|ˈɔlˌwez|副詞|總是；永遠|每一次都這樣。|He always wants tea.|他總是要茶。|
+and|ænd|連接詞|和；而且|把兩個字、兩件事連在一起。|She sells tea and rice.|她賣茶和飯。|
+another|əˈnʌðɚ|限定詞、代名詞|另一個；再一個|不是這個，而是不同的或多一個。|Let us open another day.|我們再開一天吧。|
+answer|ˈænsɚ|動詞、名詞|回答；回應；答案|對問題說出或做出回應。|Tap the picture to answer.|點圖片來回答。|answers,answered,answering
+any|ˈɛni|限定詞、代名詞|任何；任一|不管哪一個都可以。|Press any word to see its meaning.|按任何一個字就能看到意思。|
+anything|ˈɛniˌθɪŋ|代名詞|任何東西|常用在否定句和問句。|I cannot find anything.|我什麼都找不到。|
+app|æp|名詞|應用程式|application 的簡稱，裝在手機或電腦上的程式。|This game works like an app.|這個遊戲用起來就像 App。|apps
+application|ˌæpləˈkeʃən|名詞|應用程式；申請|平常簡稱 app；也指「申請」。|This application is small.|這個應用程式很小。|applications
+apprentice|əˈprɛntəs|名詞|學徒|跟著別人邊做邊學的人。|The apprentice learns every day.|學徒每天都在學習。|apprentices
+around|ɚˈaʊnd|副詞、介系詞|四處；在……周圍|look around 是「到處看看」。|Look around the market.|在夜市裡到處看看。|
+arrow|ˈæro|名詞|箭頭；箭|鍵盤上的方向鍵叫 arrow keys。|Drop it under the arrow.|放在箭頭下面。|arrows
+as|æz|連接詞、介系詞|像……一樣；當作；當……時|as … as … 表示「和……一樣」；as long as 表示「只要」。|This three is as strong as that one.|這個三和那個三一樣有力。|
+ask|æsk|動詞|問；詢問|想知道答案時說出問題。|Ask one question every turn.|每一手都問自己一個問題。|asks,asked,asking
+asleep|əˈslip|形容詞|睡著的|half asleep 是「半睡半醒」。|The cat is asleep.|貓睡著了。|
+at|æt|介系詞|在（某一點、某個時間）|用來指很明確的位置或時間點。|The market opens at night.|夜市在晚上開始。|
+attack|əˈtæk|動詞、名詞|攻擊|主動去打或傷害。|The cat attacked the fish.|貓攻擊了那條魚。|attacks,attacked,attacking
+attempt|əˈtɛmpt|名詞、動詞|嘗試|試著做一件事，不一定成功。|He solved it at the third attempt.|他第三次嘗試才解開。|attempts,attempted,attempting
+away|əˈwe|副詞|離開；去掉|離開原本的位置。give away 是「白白送掉」。|Do not give your turn away.|不要把先手白白送掉。|
+b|bi|名詞|字母 B|英文的第二個字母。在資料表裡，a 和 b 是動作的兩個位置。|The word box starts with b.|box 這個字是 b 開頭。|
+back|bæk|副詞、名詞|回去；背面|回到原來的地方。take back 是「收回」。|Two taps came back.|還回來兩次。|backs:take-backs 就是「收回步驟」
+bag|bæg|名詞|袋子；包|裝東西的袋子。|She has a red bag.|她有一個紅色的袋子。|bags
+ball|bɔl|名詞|球；球狀物|圓圓的東西。rice ball 是「飯糰」。|The boy has a ball.|那個男孩有一顆球。|balls
+be|bi|動詞|是；存在|最基本的動詞，表示「是什麼」或「在哪裡」。會跟著主詞改變樣子。|Be patient.|要有耐心。|am:用在 I 之後,is:用在單數主詞之後,are:用在 you 和複數主詞之後,was:is、am 的過去式,were:are 的過去式,been:過去分詞,being
+beat|bit|動詞|擊敗；打贏|後面直接接對手。過去式也是 beat。|You can beat Sleepy.|你可以打贏愛睏。|beats,beaten:過去分詞,beating
+become|bɪˈkʌm|動詞|變成；成為|從一種狀態變成另一種狀態。|Two seeds become a sprout.|兩顆種子變成一株嫩芽。|becomes,became:過去式,becoming
+before|bɪˈfɔr|介系詞、連接詞|在……之前|表示時間或順序在前面。|Look before you tap.|點之前先看一下。|
+begin|bɪˈgɪn|動詞|開始|和 start 意思相同。|The lesson begins now.|課程現在開始。|begins,began:過去式,begun:過去分詞,beginning
+beginner|bɪˈgɪnɚ|名詞|初學者；新手|剛開始學某件事的人。|Every strong player was a beginner once.|每個高手都曾經是新手。|beginners
+below|bɪˈlo|介系詞、副詞|在……下面|位置比某物低；級別較低也可以用。|Beat the level below first.|先擊敗下面那一級。|
+beside|bɪˈsaɪd|介系詞|在……旁邊|和 next to 意思相同。|Drop it beside the box.|把它放在箱子旁邊。|
+big|bɪg|形容詞|大的|尺寸或程度大。|That was a big mistake.|那是個大失誤。|bigger:比較級,biggest:最高級
+board|bɔrd|名詞|板子；桌面|在資料表裡指桌上東西的擺法。|He wrote the price on a board.|他把價錢寫在板子上。|boards
+body|ˈbɑdi|名詞|身體；（文章的）內容|在資料表裡指課文的主要內容。|The body of the letter is short.|這封信的內容很短。|bodies
+book|bʊk|名詞|書|很多頁合在一起，可以讀的東西。|I read this book twice.|這本書我讀了兩次。|books
+both|boθ|限定詞、代名詞|兩個都|剛好兩個，而且兩個都算。|Both ends are open.|兩端都是空的。|
+bowl|bol|名詞|碗|裝飯或湯的圓形容器。|I ate two bowls of rice.|我吃了兩碗飯。|bowls
+bowl of rice|bol ʌv raɪs|名詞片語|一碗飯|米食線的第 2 種。|He ate two bowls of rice.|他吃了兩碗飯。|bowls of rice:複數
+box|bɑks|名詞|箱子；盒子|裝東西的方形容器。|Open the box next to it.|打開它旁邊的箱子。|boxes
+boy|bɔɪ|名詞|男孩|年紀小的男生。|The boy wants shaved ice.|那個男孩想吃剉冰。|boys
+brain|bren|名詞|腦；頭腦|用來思考的器官。遊戲用 brain.db 存引擎的知識。|Your brain learns from mistakes.|你的大腦會從錯誤中學習。|brains
+bread|brɛd|名詞|麵包|用麵粉烤成的食物。|I eat bread in the morning.|我早上吃麵包。|
+browser|ˈbraʊzɚ|名詞|瀏覽器|用來看網頁的程式，例如 Safari 或 Chrome。|Open the game in your browser.|用瀏覽器打開遊戲。|browsers
+bubble|ˈbʌbəl|名詞|泡泡|bubble tea 是「珍珠奶茶」，因為搖出來會有泡泡而得名。|The bubbles go up.|泡泡往上升。|bubbles
+bubble tea|ˈbʌbəl ti|名詞片語|珍珠奶茶|茶飲線的第 6 種。來自台灣，現在全世界都喝得到。|Bubble tea comes from Taiwan.|珍珠奶茶來自台灣。|
+build|bɪld|動詞|建造；建立|一步一步做出來。|They build a new stall.|他們蓋了一個新攤位。|builds,built:過去式、過去分詞,building
+bun|bʌn|名詞|小圓麵包；包子|圓圓的麵包。steamed bun 是「包子、饅頭」。|This bun is hot.|這個包子很燙。|buns
+but|bʌt|連接詞|但是|後面接相反或意外的內容。|I attacked, but he found the answer.|我進攻了，但他找到了應對的方法。|
+buy|baɪ|動詞|買|付錢得到東西。相反詞是 sell。|I want to buy a flower.|我想買一朵花。|buys,bought:過去式、過去分詞,buying
+by|baɪ|介系詞|藉由；被；在……旁邊；相差|說明用什麼方法、是誰做的，或差多少。|She won by ten coins.|她以十個金幣的差距贏了。|
+can|kæn|助動詞|能；可以|表示有能力或被允許做某件事。|Can you see the winning move?|你看得出致勝的一手嗎？|could:過去式
+cannot|ˈkænɑt|助動詞|不能；無法|can 的否定，寫成一個字。|You cannot tap when the table is full.|桌子滿了就不能點。|
+careful|ˈkɛrfəl|形容詞|小心的|注意避免出錯或受傷。|Be careful. The tea is hot.|小心，茶很燙。|
+cat|kæt|名詞|貓|常見的寵物，會喵喵叫。|A cat sits under the table.|一隻貓坐在桌子底下。|cats
+center|ˈsɛntɚ|名詞|中心；中央|最中間的地方。|The table is in the center.|桌子在正中央。|centers
+chain|tʃen|名詞|鏈子；一連串|一個接一個連在一起的東西。|This is a chain of merges.|這是一連串的合成。|chains
+chance|tʃæns|名詞|機會；可能性|有可能發生的程度。|You have a good chance today.|你今天很有機會。|chances
+change|tʃendʒ|動詞、名詞|改變|變得和以前不一樣。|One order can change your day.|一張訂單就能改變你的一天。|changes,changed,changing
+chart|tʃɑrt|名詞|圖表|把數字畫成線或長條，讓人一眼看懂。|The chart shows your coins.|這張圖表顯示你的金幣。|charts
+check|tʃɛk|動詞、名詞|檢查；確認|仔細看是不是正確。|Check the crossing first.|先檢查交會點。|checks,checked,checking
+choose|tʃuz|動詞|選擇|從幾個裡面挑一個。|Choose the best point.|選出最好的點。|chooses,chose:過去式,chosen:過去分詞,choosing
+chrome|krom|專有名詞|Chrome（谷歌的瀏覽器）|很多人用的瀏覽器。原意是閃亮的金屬「鉻」。|I use Chrome on my phone.|我在手機上用 Chrome。|
+clean|klin|形容詞、動詞|乾淨的；清潔|沒有灰塵或雜物。|Keep your table clean.|保持桌面乾淨。|cleans,cleaned,cleaning
+clever|ˈklɛvɚ|形容詞|聰明的|很會想辦法。遊戲裡是第 8 級鄰居的名字。|That was a clever idea.|那是個聰明的主意。|
+clock|klɑk|名詞|時鐘|顯示時間的東西。watch the clock 是「注意時間」。|Look at the clock.|看一下時鐘。|clocks
+close|kloz|動詞、形容詞|關上；接近的|當動詞是「關閉」（尾音 z），當形容詞是「接近」（尾音 s）。|Please close the door.|請關門。|closes,closed,closing
+clumsy|ˈklʌmzi|形容詞|笨手笨腳的；糊塗的|常打翻東西或出錯。遊戲裡是第 2 級鄰居的名字。|I am clumsy in the morning.|我早上總是笨手笨腳。|
+code|kod|名詞|代碼；程式碼|代表某件事的一組字或數字，也指電腦程式。|He writes code every day.|他每天寫程式。|codes
+coin|kɔɪn|名詞|硬幣；金幣|圓形的錢。|The tea costs four coins.|這杯茶要四個金幣。|coins
+cold|kold|形容詞|冷的|溫度很低。相反詞是 hot。|Shaved ice is cold.|剉冰很冰。|
+come|kʌm|動詞|來；到達|往說話的人靠近，或某件事將要發生。|A strong attack is coming.|強大的攻擊要來了。|comes,came:過去式,coming
+compare|kəmˈpɛr|動詞|比較|看兩個東西哪裡相同、哪裡不同。|Compare the two prices.|比較這兩個價錢。|compares,compared,comparing
+connection|kəˈnɛkʃən|名詞|連線；關聯|遊戲裡指網路連線。|Check your phone's connection.|檢查你手機的網路連線。|connections
+cost|kɔst|動詞、名詞|花費；讓人付出|需要付的錢或代價。三態同形。|That mistake cost me ten coins.|那個失誤讓我少賺十個金幣。|costs
+count|kaʊnt|動詞|數；算數|也有「有效、被承認」的意思。|Count what is missing.|算一算還缺什麼。|counts,counted,counting
+crab|kræb|名詞|螃蟹|有兩隻大螯、橫著走的海中動物。|The crab walks to the side.|螃蟹橫著走。|crabs
+crate|kret|名詞|貨箱；木箱|裝貨物的大箱子。遊戲裡點它就會拿到新的貨。|Tap the crate to get new goods.|點貨箱拿新的貨。|crates
+crossing|ˈkrɔsɪŋ|名詞|十字路口；交會處|兩條路相遇的地方。|Meet me at the crossing.|在路口等我。|crossings
+cunning|ˈkʌnɪŋ|形容詞|老練的；狡猾的|很會算計。遊戲裡是第 9 級鄰居的名字。|The fox is cunning.|狐狸很狡猾。|
+cup|kʌp|名詞|杯子|喝茶或咖啡用的容器。|This cup is empty.|這個杯子是空的。|cups
+cup of tea|kʌp ʌv ti|名詞片語|一杯茶|茶飲線的第 3 種。one cup of tea, two cups of tea。|I want a cup of tea.|我想要一杯茶。|cups of tea:複數
+customer|ˈkʌstəmɚ|名詞|客人；顧客|來買東西的人。|The customer wants a mango.|客人要一顆芒果。|customers
+cut|kʌt|動詞、名詞|切；剪|用刀分開。三態同形。|Cut the fish in two.|把魚切成兩半。|cuts,cutting
+data|ˈdetə|名詞|資料；數據|存下來的數字、文字等內容。|The game keeps your data on this phone.|遊戲把你的資料存在這支手機裡。|
+database|ˈdetəˌbes|名詞|資料庫|把很多資料整理好存放的地方，之後可以快速查到。|Every move is stored in the database.|每一手都存在資料庫裡。|databases
+day|de|名詞|一天；日子|24 小時。遊戲裡一天就是擺攤一次。|It was a good day.|今天是很棒的一天。|days
+db|ˌdiˈbi|縮寫|資料庫（database 的縮寫）|常用在檔名最後，例如 market.db。|The file name ends in db.|這個檔名的結尾是 db。|
+defend|dɪˈfɛnd|動詞|保護；防守|不讓別人傷害。|The dog defends the stall.|那隻狗保護攤位。|defends,defended,defending
+defense|dɪˈfɛns|名詞|防守；保護|動詞 defend 的名詞。|The shell is a good defense.|殼是很好的保護。|
+device|dɪˈvaɪs|名詞|裝置；設備|手機、平板、電腦都是 device。|Your games are saved on this device.|你的對局存在這台裝置上。|devices
+dictionary|ˈdɪkʃəˌnɛri|名詞|字典|用來查字的意思。|Look up the word in the dictionary.|在字典裡查這個字。|dictionaries
+do|du|動詞、助動詞|做；（用來形成問句和否定）|當助動詞時沒有特別意思，用來問問題或說「不」。|What do you do next?|你接下來怎麼做？|does:用在 he、she、it 之後,did:過去式,done:過去分詞；完成的,doing
+dog|dɔg|名詞|狗|人類常養的寵物，會看門。|The dog sleeps under the table.|那隻狗在桌子底下睡覺。|dogs
+door|dɔr|名詞|門|進出房間或房子的地方。|Open the door, please.|請打開門。|doors
+dough|do|名詞|麵團|麵粉加水揉成的軟團，可以做麵和包子。gh 不發音。|Dough becomes noodles.|麵團會變成麵條。|
+down|daʊn|副詞|向下|往低的地方。up and down 是「直的方向」。|The line runs up and down.|這條線是直的。|
+download|ˈdaʊnˌlod|動詞、名詞|下載|把檔案存到自己的裝置裡。|You can download your data.|你可以下載你的資料。|downloads,downloaded,downloading
+drag|dræg|動詞|拖曳|按住東西再移動。|Drag one leaf onto the other.|把一片葉子拖到另一片上。|drags,dragged,dragging
+draw|drɔ|動詞、名詞|畫；平手|用筆畫圖；比賽沒有輸贏也叫 draw。|She draws a crab.|她畫了一隻螃蟹。|draws,drew:過去式,drawn:過去分詞,drawing
+drink|drɪŋk|名詞、動詞|飲料；喝|可以喝的東西，或喝的動作。|I want a cold drink.|我想喝冷飲。|drinks,drank:過去式,drinking
+drop|drɑp|動詞、名詞|放下；掉落|讓東西落下。|Drop the item on the table.|把東西放在桌上。|drops,dropped,dropping
+dumpling|ˈdʌmplɪŋ|名詞|餃子|用麵皮包餡做成的食物。|I ate ten dumplings.|我吃了十顆餃子。|dumplings
+each|itʃ|限定詞、代名詞|每一個|一個一個分開來看。|Each tap costs one.|每點一次就用掉一次。|
+early|ˈɝli|副詞、形容詞|早；提早|在平常或需要的時間之前。|Sleepy closes early.|愛睏很早收攤。|earlier:比較級,earliest:最高級
+earn|ɝn|動詞|賺；贏得|工作後得到錢。|You earned fifty coins.|你賺了五十個金幣。|earns,earned,earning
+easy|ˈizi|形容詞|簡單的；容易的|不難。相反詞是 hard。|The first level is easy.|第一級很簡單。|easier:比較級,easiest:最高級
+eat|it|動詞|吃|把食物放進嘴裡吞下去。|We eat at the market.|我們在夜市吃東西。|eats,ate:過去式,eaten:過去分詞,eating
+egg|ɛg|名詞|蛋|雞生的，可以做煎蛋。|This omelet needs two eggs.|這個煎蛋需要兩顆蛋。|eggs
+eight|et|數詞|八|7 的下一個數字。|A fish needs eight shells.|一條魚需要八個貝殼。|
+else|ɛls|副詞|其他；另外|跟在 nothing、everything、what 等字後面。|There is nothing else to do.|沒有其他事要做了。|
+empty|ˈɛmpti|形容詞|空的|裡面什麼都沒有。|This point is empty.|這一點是空的。|
+end|ɛnd|名詞、動詞|結束；末端|事情的最後，或某物的兩頭。|The day ends when you close.|你收攤時這一天就結束了。|ends,ended,ending
+engine|ˈɛndʒən|名詞|引擎|讓機器動起來的部分。這裡指會自己擺攤的程式。|The engine learns from its mistakes.|引擎會從錯誤中學習。|engines
+english|ˈɪŋglɪʃ|名詞、形容詞|英文；英國的|很多國家使用的語言，第一個字母要大寫。|I learn English at the market.|我在夜市學英文。|
+enough|ɪˈnʌf|限定詞、副詞|足夠；夠|達到需要的量。|One seed is enough.|一顆種子就夠了。|
+enter|ˈɛntɚ|動詞、名詞|進入；輸入鍵|鍵盤上的 Enter 鍵用來確認。|Press Enter to pick up the item.|按 Enter 拿起東西。|enters,entered,entering
+erase|ɪˈres|動詞|清除；擦掉|把寫好或存好的內容去掉，變成沒有。|Do not erase my games.|不要清除我的對局。|erases,erased,erasing
+even|ˈivɪn|形容詞、副詞|平手的；甚至|兩邊一樣多時就是 even。|The two stalls are even.|兩個攤位平手。|
+every|ˈɛvri|限定詞|每一；所有的|整個範圍裡的每一個。|Every move matters.|每一手都很重要。|
+everyone|ˈɛvriˌwʌn|代名詞|每個人|所有的人。|Everyone can learn this game.|每個人都能學會這個遊戲。|
+everything|ˈɛvriˌθɪŋ|代名詞|每件事；一切|所有的事物。|Everything is ready.|一切都準備好了。|
+example|ɪgˈzæmpəl|名詞|例子|用來說明的樣本。|This puzzle is a good example.|這一題是很好的例子。|examples
+exist|ɪgˈzɪst|動詞|存在|真的有這個東西。|That puzzle does not exist.|那一題不存在。|exists,existed,existing
+face|fes|動詞、名詞|面對；臉|當動詞指「和……比賽」或「面對」。|The customer has a happy face.|那位客人笑臉迎人。|faces,faced,facing
+favorite|ˈfevərɪt|形容詞|最喜歡的|比其他都更喜歡。|Tea is my favorite drink.|茶是我最喜歡的飲料。|
+few|fju|限定詞|很少；幾個|a few 是「幾個」；只說 few 則強調「很少」。|It takes a few seconds.|需要幾秒鐘。|
+fifth|fɪfθ|數詞、形容詞|第五的|順序在第四之後。|Milk tea is the fifth item.|奶茶是第五種東西。|
+fifty|ˈfɪfti|數詞|五十|5 乘 10。|The price is fifty coins.|價錢是五十個金幣。|
+file|faɪl|名詞|檔案|存在電腦或手機裡的一份資料。|Your games are saved in one file.|你的對局都存在一個檔案裡。|files
+fill|fɪl|動詞|填滿；補上|把空的地方放進東西。|Fill the empty places in your album.|把圖鑑裡的空位補滿。|fills,filled,filling
+find|faɪnd|動詞|找到；發現|看出或得到原本不知道的東西。|Can you find the best move?|你能找到最好的一手嗎？|finds,found:過去式、過去分詞,finding
+finish|ˈfɪnɪʃ|動詞|完成；結束|把事情做到最後。|Finish the lesson first.|先完成課程。|finishes,finished,finishing
+first|fɝst|形容詞、副詞|第一的；首先|順序在最前面。|Serve her first.|先交貨給她。|
+fish|fɪʃ|名詞|魚|住在水裡、用鰓呼吸的動物。單複數同形。|The fish is in the water.|魚在水裡。|
+fit|fɪt|動詞|適合；相配|大小或種類剛好。|Spice fits everything.|香料什麼都能配。|fits,fitted
+five|faɪv|數詞|五|4 的下一個數字。|I served five customers.|我服務了五位客人。|
+flour|ˈflaʊɚ|名詞|麵粉|小麥磨成的白色粉。發音和 flower 一樣。|Bread is made from flour.|麵包是用麵粉做的。|
+flower|ˈflaʊɚ|名詞|花|植物上漂亮的部分。|She likes red flowers.|她喜歡紅色的花。|flowers
+for|fɔr|介系詞|為了；給|說明目的、對象或時間長度。|This hint is for you.|這個提示是給你的。|
+forget|fɚˈgɛt|動詞|忘記|想不起來。相反詞是 remember。|Do not forget the order.|不要忘記訂單。|forgets,forgot:過去式,forgetting
+form|fɔrm|名詞、動詞|形式；狀態；形成|off form 是「狀態不好」。單字的變化也叫 form。|He is off form today.|他今天狀態不好。|forms,formed,forming
+forty|ˈfɔrti|數詞|四十|4 乘 10。|Forty taps are enough.|四十次就夠了。|
+four|fɔr|數詞|四|3 的下一個數字。|Four customers left.|四位客人離開了。|fours
+fourth|fɔrθ|數詞、形容詞|第四的|順序在第三之後。|The teapot is the fourth item.|茶壺是第四種東西。|
+fox|fɑks|名詞|狐狸|尾巴蓬鬆、很聰明的動物。|The fox ran away.|狐狸跑走了。|foxes
+free|fri|形容詞|自由的；空著的；免費的|a free space 是「空格」；for free 是「不用錢」。|There is one free space.|有一個空格。|
+fresh|frɛʃ|形容詞|新鮮的|剛做好或剛採下來的。|The fish is fresh.|魚很新鮮。|
+fried|fraɪd|形容詞|炒的；炸的|fry 的過去分詞。fried rice 是「炒飯」。|I ate fried rice today.|我今天吃了炒飯。|
+fried rice|fraɪd raɪs|名詞片語|炒飯|米食線的第 5 種。|My mother makes good fried rice.|我媽媽的炒飯很好吃。|
+friend|frɛnd|名詞|朋友|你認識而且喜歡的人。|My friend sells fruit.|我朋友賣水果。|friends
+from|frʌm|介系詞|從；來自|說明開始的地方或來源。|Learn from your mistakes.|從錯誤中學習。|
+fruit|frut|名詞|水果|長在植物上、可以吃的部分。|Mango is my favorite fruit.|芒果是我最愛的水果。|fruits
+fruit stand|frut stænd|名詞片語|水果攤|水果線的最後一種。|She bought a mango at the fruit stand.|她在水果攤買了一顆芒果。|
+fry|fraɪ|動詞|炒；炸|用油煮食物。|Fry the rice with an egg.|用一顆蛋來炒飯。|fries,frying
+full|fʊl|形容詞|滿的；完整的|沒有空位。相反詞是 empty。|The table is full.|桌子滿了。|
+game|gem|名詞|遊戲|有規則、可以玩的活動。|This game teaches me English words.|這個遊戲教我英文單字。|games
+generation|ˌdʒɛnɚˈeʃən|名詞|世代；一代|遊戲裡，引擎每學完一輪就是新的一代。|Each generation earns more.|每一代都賺得更多。|generations
+get|gɛt|動詞|得到；變得|很常用的字。|You get two taps back.|你會拿回兩次。|gets,got:過去式,getting
+give|gɪv|動詞|給|把東西交給別人。give up 是「放棄」。|Do not give up.|不要放棄。|gives,gave:過去式,given:過去分詞,giving
+go|go|動詞|去；走|移動到別的地方，或事情往某個方向發展。|Let us go home.|我們回家吧。|goes,went:過去式,gone:過去分詞；不見了,going
+goal|gol|名詞|目標|想要達到的結果。|My goal is to earn more than Legend.|我的目標是賺贏傳奇。|goals
+good|gʊd|形容詞|好的|品質好或適合。比較級和最高級變化不規則。|That is a good point.|那是一個好點。|better:比較級：更好的,best:最高級：最好的
+goods|gʊdz|名詞|貨物；商品|拿來賣的東西，永遠用複數。|New goods come out of the crate.|新的貨從貨箱出來。|
+green|grin|形容詞、名詞|綠色的；綠色|葉子的顏色。|The tea leaf is green.|茶葉是綠色的。|
+half|hæf|名詞、形容詞|一半；半|分成兩等份的其中一份。|Half of the day is over.|一天過了一半。|halves:複數
+happy|ˈhæpi|形容詞|開心的|心情很好。|The customer looks happy.|客人看起來很開心。|
+hard|hɑrd|形容詞、副詞|困難的；硬的；努力地|不容易。相反詞是 easy。|The last level is hard.|最後一級很難。|harder:比較級,hardest:最高級
+hasty|ˈhesti|形容詞|急躁的；匆忙的|太快、沒想清楚。遊戲裡是第 3 級鄰居的名字。|A hasty tap wastes stock.|匆忙的一點會浪費次數。|
+have|hæv|動詞、助動詞|有；（用來形成完成式）|表示擁有；加過去分詞表示「已經做過」。|I have three cups of tea.|我有三杯茶。|has:用在 he、she、it 之後,had:過去式,having
+he|hi|代名詞|他|指一個男生，當主詞用。|He wants a cup of tea.|他想要一杯茶。|him:受詞,his:他的
+head|hɛd|名詞|頭；腦中|in its head 是「在腦中」。|He plans the day in his head.|他在腦中規劃這一天。|heads
+help|hɛlp|動詞、名詞|幫助|讓別人更容易做到。|A hint can help you.|提示可以幫助你。|helps,helped,helping
+here|hir|副詞|這裡|說話的人所在或指著的地方。|Drop it here.|放在這裡。|
+high|haɪ|形容詞、副詞|高的；高高地|離地面遠，或數字大。|Her rating is very high.|她的等級分很高。|higher:比較級,highest:最高級
+hint|hɪnt|名詞|提示|不直接講答案，但幫你往對的方向想。|I need a hint.|我需要提示。|hints
+hold|hold|動詞|握住；按住|press and hold 是「長按」。|Press and hold the picture.|長按這張圖。|holds,held:過去式、過去分詞,holding
+home|hom|名詞、副詞|家；回家|住的地方。|I play this game at home.|我在家玩這個遊戲。|homes
+hot|hɑt|形容詞|熱的；燙的|溫度很高。相反詞是 cold。|The tea is hot.|茶很燙。|
+how|haʊ|副詞|如何；怎麼|問方法或程度。|How do you make milk tea?|奶茶要怎麼做？|
+hurry|ˈhɝi|動詞、名詞|趕快；匆忙|很快地做。|Hurry! The customer is leaving.|快點！客人要走了。|hurries,hurried
+i|aɪ|代名詞|我|指自己，永遠大寫，當主詞用。|I like bubble tea.|我喜歡珍珠奶茶。|me:受詞,my:我的,mine:我的（東西）
+ice|aɪs|名詞|冰|水冷到變硬。|Put ice in the juice.|在果汁裡加冰。|
+id|ˌaɪˈdi|縮寫|編號（identity 的縮寫）|用來分辨每一筆資料的號碼。|Every day has its own id.|每一天都有自己的編號。|ids
+idea|aɪˈdiə|名詞|想法；主意|腦中想到的東西。|I have a good idea.|我有一個好主意。|ideas
+identity|aɪˈdɛntɪˌti|名詞|身分|說明「是誰」或「是哪一個」。縮寫是 ID。|The number shows its identity.|這個號碼顯示它的身分。|identities
+if|ɪf|連接詞|如果|後面接條件。|If the table is full, sell something.|如果桌子滿了，就賣掉一些東西。|
+important|ɪmˈpɔrtənt|形容詞|重要的|影響很大，需要注意。|This is an important lesson.|這是很重要的一課。|
+in|ɪn|介系詞、副詞|在……裡面；以……方式|用來說地點、時間或狀態。|There is a shell in the box.|箱子裡有一個貝殼。|
+inside|ˌɪnˈsaɪd|副詞、介系詞|在裡面|相反詞是 outside。|There is a crab inside.|裡面有一隻螃蟹。|
+instead|ɪnˈstɛd|副詞|代替；反而|不做原本那個，改做這個。|Try this point instead.|改下這一點試試。|
+into|ˈɪntu|介系詞|進入；變成|往裡面去，或變成另一種樣子。|Merge two items into one.|把兩個東西合成一個。|
+it|ɪt|代名詞|它；這件事|指前面說過的東西或事情。|Take the cup and serve it.|拿起杯子端給客人。|its:它的
+item|ˈaɪtəm|名詞|物品；項目|清單或桌上的一樣東西。|Tap an item to see its name.|點一個東西看它的名字。|items
+itself|ɪtˈsɛlf|代名詞|它自己|動作回到自己身上。|The engine teaches itself.|引擎自己教自己。|
+juice|dʒus|名詞|果汁|從水果擠出來的飲料。|This juice is cold.|這杯果汁是冰的。|juices
+kb|ˌkeˈbi|縮寫|千位元組（kilobyte 的縮寫）|檔案大小的單位。|The file is 50 KB.|這個檔案是 50 KB。|
+keep|kip|動詞|保持；留著|不改變、不丟掉。keep + 動詞 ing 是「一直做」。|Keep playing.|繼續下。|keeps,kept:過去式、過去分詞,keeping
+key|ki|名詞、形容詞|按鍵；鑰匙；關鍵的|鍵盤上的按鍵，或開門的鑰匙。|Press any key to start.|按任意鍵開始。|keys
+kilobyte|ˈkɪləˌbaɪt|名詞|千位元組|檔案大小的單位，縮寫是 KB。|This file is one kilobyte.|這個檔案是一千位元組。|kilobytes
+kind|kaɪnd|名詞、形容詞|種類；親切的|這裡指「哪一種」。|What kind of puzzle is this?|這是哪一種題目？|kinds
+knife|naɪf|名詞|刀子|用來切東西的工具。開頭的 k 不發音。|Be careful with the knife.|用刀要小心。|knives:複數
+know|no|動詞|知道；認識|腦中有這個資訊。開頭的 k 不發音。|I know the rules.|我知道規則。|knows,knew:過去式,known:過去分詞,knowing
+land|lænd|動詞、名詞|落下；陸地|從空中掉到某處。|The goods land near the crate.|貨會落在貨箱附近。|lands,landed,landing
+language|ˈlæŋgwɪdʒ|名詞|語言|人用來說話和寫字的方式。|She knows two languages.|她會兩種語言。|languages
+last|læst|形容詞、動詞|最後的；上一個|順序在最後面，或離現在最近的一次。|This is the last crate.|這是最後一個貨箱。|
+late|let|形容詞、副詞|晚的；遲|超過需要的時間。too late 是「太遲」。|It is too late. The customer left.|太遲了，客人走了。|later:比較級；之後,latest:最高級
+leaf|lif|名詞|葉子|長在樹枝上的綠色部分。|A green leaf is on the table.|桌上有一片綠葉。|leaves:複數；也是動詞「離開」
+learn|lɝn|動詞|學習；學會|得到新的知識或能力。|I learn one word every day.|我每天學一個字。|learns,learned,learning
+leave|liv|動詞|離開；留下|走開，或讓東西留在某種狀態。|This move leaves both ends open.|這一手讓兩端都空著。|leaves,leaving
+left|lɛft|名詞、形容詞|左邊；剩下的|方向「左」；也是 leave 的過去式，指「剩下」。|You have five taps left.|你還剩五次。|
+legend|ˈlɛdʒənd|名詞|傳奇；傳說|非常有名、很厲害的人。遊戲裡是第 10 級鄰居的名字。|She is a legend at the market.|她是夜市裡的傳奇。|legends
+length|lɛŋkθ|名詞|長度|有多長。形容詞是 long。|The length of this chain is five.|這串連攻的長度是五。|lengths
+lesson|ˈlɛsən|名詞|一課；教訓|一次學習的內容。|The lesson has three steps.|這一課有三個步驟。|lessons
+let|lɛt|動詞|讓；允許|後面接人，再接原形動詞。三態同形。|Let me think.|讓我想一想。|lets,letting
+letter|ˈlɛtɚ|名詞|字母；信|A、B、C 都是 letter；寄給別人的信也是。|This word has five letters.|這個字有五個字母。|letters
+level|ˈlɛvəl|名詞|級別；程度|遊戲裡的關卡，共有 10 級。|Level ten is very hard.|第十級非常難。|levels
+like|laɪk|介系詞、動詞|像；喜歡|當介系詞是「像……一樣」，當動詞是「喜歡」。|I like this game.|我喜歡這個遊戲。|likes,liked,liking
+line|laɪn|名詞、動詞|線；一系列|遊戲裡指同一系列的東西，例如茶葉到茶攤。|Tea leaf is the first item in this line.|茶葉是這條線的第一種東西。|lines,lined,lining
+little|ˈlɪtəl|形容詞、副詞|小的；少的|a little at a time 是「一次一點點」。|Practice a little every day.|每天練習一點點。|
+live|lɪv|動詞|住；生活；存在於|也可以指資料「存放在」某處。|I live near the school.|我住在學校附近。|lives,lived,living
+load|lod|動詞|載入|把資料讀進裝置裡。|The game loads in a few seconds.|遊戲幾秒就載入了。|loads,loaded,loading
+lock|lɑk|動詞、名詞|鎖住；鎖|讓別人打不開。|The next level is locked.|下一級還鎖著。|locks,locked,locking
+long|lɔŋ|形容詞、副詞|長的；久地|長度或時間很多。|She waited a long time.|她等了很久。|longer:比較級,longest:最高級
+look|lʊk|動詞|看；看起來|look at 是「看著」，look for 是「尋找」，look up 是「查」。|Look at the orders first.|先看訂單。|looks,looked,looking
+lose|luz|動詞|輸；失去|相反詞是 win（贏）或 find（找到）。|I do not want to lose.|我不想輸。|loses,losing
+loss|lɔs|名詞|輸；損失|動詞 lose 的名詞。在資料表裡指引擎猜錯的程度。|Learn from every loss.|從每次輸中學習。|losses
+lost|lɔst|動詞、形容詞|輸了；失去的|lose 的過去式。|I lost ten coins.|我少了十個金幣。|
+lunch|lʌntʃ|名詞|午餐|中午吃的飯。lunch box 是「便當」。|What do you want for lunch?|你午餐想吃什麼？|
+lunch box|lʌntʃ bɑks|名詞片語|便當|米食線的第 6 種。|There is an omelet in my lunch box.|我的便當裡有煎蛋。|lunch boxes:複數
+main|men|形容詞|主要的|最重要的那一個。|This is the main idea.|這是主要的想法。|
+make|mek|動詞|做；形成|製造出來，或讓事情發生。|Make a cup of tea.|泡一杯茶。|makes,made:過去式、過去分詞,making
+mango|ˈmæŋgo|名詞|芒果|甜甜的黃色熱帶水果。|This mango is sweet.|這顆芒果很甜。|mangoes
+many|ˈmɛni|限定詞|許多|用在可以數的東西。|There are many puzzles.|有很多題目。|
+mark|mɑrk|名詞、動詞|記號；標記|用來指出位置的符號。|The red mark shows the answer.|紅色記號標出答案。|marks,marked,marking
+market|ˈmɑrkɪt|名詞|市場；市集|很多攤位賣東西的地方。night market 是「夜市」。|We go to the night market.|我們去逛夜市。|markets
+matter|ˈmætɚ|動詞、名詞|重要；要緊；事情|動詞表示「有關係、重要」。no matter 是「不管」。|Order matters.|順序很重要。|matters,mattered
+may|me|助動詞|可能；可以|表示不確定，或允許。|This move may be a mistake.|這一手可能是失誤。|
+mean|min|動詞|意思是；意味著|說明一個字或一件事代表什麼。|What does this word mean?|這個字是什麼意思？|means,meant:過去式、過去分詞
+meaning|ˈminɪŋ|名詞|意思；意義|一個字或一句話所表達的內容。|This word has two meanings.|這個字有兩個意思。|meanings
+meet|mit|動詞|相遇；會合|兩個人或兩條線碰在一起。|The two lines meet here.|兩條線在這裡相會。|meets,met:過去式、過去分詞,meeting
+memory|ˈmɛmɚi|名詞|記憶|記得的事情。|The engine has a good memory.|引擎的記憶很好。|memories
+merge|mɝdʒ|動詞、名詞|合併；合成|把兩個變成一個。|Merge two leaves into a tea bag.|把兩片茶葉合成一個茶包。|merges,merged,merging
+messy|ˈmɛsi|形容詞|亂的；邋遢的|東西沒有放整齊。遊戲裡是第 4 級鄰居的名字。|His table is messy.|他的桌子很亂。|
+milk|mɪlk|名詞|牛奶|白色的飲料，加進茶裡就是奶茶。|Milk and tea make milk tea.|牛奶和茶變成奶茶。|
+milk tea|mɪlk ti|名詞片語|奶茶|茶飲線的第 5 種。|This milk tea is sweet.|這杯奶茶很甜。|
+missing|ˈmɪsɪŋ|形容詞|缺少的；不見的|應該要有卻沒有。|One item is missing.|缺少一樣東西。|
+mistake|mɪˈstek|名詞|錯誤|做錯的事。make a mistake 是「犯錯」。|I made a mistake today.|我今天犯了一個錯。|mistakes
+mixed|mɪkst|形容詞|混合的|裡面有不只一種東西。|This is a mixed crate.|這是混合貨箱。|
+moment|ˈmomənt|名詞|時刻；片刻|很短的一段時間。|Wait a moment.|等一下。|moments
+more|mɔr|限定詞、副詞|更多；更|many、much 的比較級；也放在長形容詞前面表示「更」。|I need more practice.|我需要更多練習。|
+morning|ˈmɔrnɪŋ|名詞|早上|中午以前的時間。|The market is closed in the morning.|夜市早上不開。|mornings
+most|most|限定詞、副詞|最多；大多數；最|many、much 的最高級。|Most customers want tea.|大多數客人要茶。|
+mother|ˈmʌðɚ|名詞|媽媽；母親|家裡生養孩子的女性。|His mother makes good dumplings.|他媽媽的餃子很好吃。|mothers
+move|muv|動詞、名詞|移動；一步|把東西換到別的位置。|Move the seed to an empty space.|把種子移到空格。|moves,moved,moving
+much|mʌtʃ|限定詞、副詞|許多；非常|用在不能數的東西。too much 是「太多」。|He does not have much time.|他時間不多。|
+must|mʌst|助動詞|必須；一定要|非做不可。|You must serve her now.|你現在必須交貨給她。|
+name|nem|名詞|名字；名稱|用來稱呼人或東西的字。|What is your name?|你叫什麼名字？|names
+near|nɪr|介系詞、形容詞|在……附近；近的|距離很短。|The box is near the crate.|箱子在貨箱附近。|nearer:比較級,nearest:最高級
+need|nid|動詞、名詞|需要|沒有就不行。|I need two more seeds.|我還需要兩顆種子。|needs,needed,needing
+neighbor|ˈnebɚ|名詞|鄰居|住在或工作在你旁邊的人。|My neighbor sells noodles.|我的鄰居賣麵。|neighbors
+never|ˈnɛvɚ|副詞|從不；絕不|一次也沒有。|He is never late.|他從不遲到。|
+new|nu|形容詞|新的|剛出現或以前沒有的。|A new customer is here.|有新客人來了。|newer:比較級,newest:最高級
+next|nɛkst|形容詞、副詞|下一個；接著|順序緊接在後。next to 是「在……旁邊」。|The next customer wants rice.|下一位客人要飯。|
+night|naɪt|名詞|晚上；夜晚|天黑的時候。|He studies every night.|他每天晚上都讀書。|nights
+no|no|限定詞、副詞|不；沒有|表示否定，或「一個都沒有」。|There are no boxes here.|這裡沒有箱子。|
+nobody|ˈnoˌbɑdi|代名詞|沒有人|一個人都沒有。|Nobody showed it how to play.|沒有人教它怎麼下。|
+noise|nɔɪz|名詞|噪音；聲音|吵的聲音。|There is too much noise here.|這裡太吵了。|noises
+noodle|ˈnudəl|名詞|麵條|用麵團做成的長條食物。|I want a bowl of noodles.|我想要一碗麵。|noodles
+noodle stand|ˈnudəl stænd|名詞片語|麵攤|麵食線的最後一種。|My friend works at a noodle stand.|我朋友在麵攤工作。|
+not|nɑt|副詞|不；沒有|放在動詞後面，表示否定。|This is not the end.|這不是結束。|
+note|not|名詞、動詞|筆記；注意|寫下來提醒自己的短文字。|I wrote a note about the prices.|我寫了關於價錢的筆記。|notes
+notebook|ˈnotˌbʊk|名詞|筆記本|用來寫筆記的本子。|Write the word in your notebook.|把這個字寫在筆記本裡。|notebooks
+nothing|ˈnʌθɪŋ|代名詞|沒有東西；沒事|什麼都沒有。|There is nothing on the table.|桌上什麼都沒有。|
+now|naʊ|副詞|現在|就是這個時候。|Serve him now.|現在就交貨給他。|
+number|ˈnʌmbɚ|名詞|數字；號碼|1、2、3 都是 number。|The number shows the price.|數字表示價錢。|numbers
+of|ʌv|介系詞|……的|說明屬於誰，或是其中的一部分。|This is the end of the line.|這是線的末端。|
+off|ɔf|副詞、介系詞|關掉；離開|相反詞是 on。|The sound is off.|聲音關掉了。|
+ok|ˌoˈke|形容詞|好的；正確的|在資料表裡，ok 是 1 表示答對。|Your answer is ok.|你的答案沒問題。|
+omelet|ˈɑmlɪt|名詞|煎蛋|把蛋打散煎成的料理。|This omelet is hot.|這個煎蛋很燙。|omelets
+on|ɑn|介系詞、副詞|在……上面；開著|相反詞是 off。|The cup is on the table.|杯子在桌上。|
+once|wʌns|副詞、連接詞|一次；曾經；一旦|at once 是「同時、立刻」。|Tap once to aim.|點一下來瞄準。|
+one|wʌn|數詞、代名詞|一；一個|也用來代替前面說過的東西。|This cup is full, but that one is empty.|這杯是滿的，但那杯是空的。|ones
+only|ˈonli|副詞、形容詞|只有；唯一的|除此之外沒有別的。|There is only one shell.|只有一個貝殼。|
+onto|ˈɑntu|介系詞|到……上面|強調「移動到上面」的動作。|Drag the spice onto the crab.|把香料拖到螃蟹上。|
+open|ˈopən|動詞、形容詞|打開；開著的|open a stall 是「開始擺攤」。|A merge opens the box.|合成會打開箱子。|opens,opened
+or|ɔr|連接詞|或者|在幾個選擇之間。|Do you want tea or juice?|你要茶還是果汁？|
+order|ˈɔrdɚ|名詞|訂單；順序|客人說他要什麼，就是 order。|This order pays forty coins.|這張訂單付四十個金幣。|orders
+other|ˈʌðɚ|限定詞、代名詞|另一個；其他的|the other 指兩個當中剩下的那一個。|Drag it onto the other one.|把它拖到另一個上面。|others
+out|aʊt|副詞|出去；向外|從裡面到外面。|Take the shell out of the box.|把貝殼從箱子裡拿出來。|
+outside|ˈaʊtˈsaɪd|副詞、介系詞|在外面|相反詞是 inside。|It is hot outside.|外面很熱。|
+over|ˈovɚ|副詞、介系詞|結束；在……上方|The day is over 是「這一天結束了」。|The day is over.|這一天結束了。|
+own|on|形容詞、動詞|自己的；擁有|放在 my、your 後面，強調「自己的」。|Build your own line.|發展你自己的線。|owns,owned
+oyster|ˈɔɪstɚ|名詞|牡蠣；蚵仔|住在硬殼裡的海鮮。oyster omelet 是「蚵仔煎」。|I like oyster omelets.|我喜歡蚵仔煎。|oysters
+oyster omelet|ˈɔɪstɚ ˈɑmlɪt|名詞片語|蚵仔煎|海鮮線的第 6 種。台灣夜市的名菜。|You must try the oyster omelet.|你一定要試試蚵仔煎。|oyster omelets:複數
+page|pedʒ|名詞|頁；頁面|書或網站的一面。|Go back to the first page.|回到第一頁。|pages
+pair|pɛr|名詞|一對；一雙|兩個一組的東西。|Find a pair on the table.|在桌上找出一對。|pairs
+part|pɑrt|名詞|部分；詞性|整體的一小塊。part of speech 是「詞性」。|This is the hard part.|這是困難的部分。|parts
+pass|pæs|動詞|通過；經過；放棄這一手|過關是 pass a level；不下這一手也叫 pass。|You passed the first level.|你通過了第一級。|passes,passed,passing
+patient|ˈpeʃənt|形容詞|有耐心的|願意等，不急。|Be patient and wait for a chance.|要有耐心，等待機會。|
+pause|pɔz|動詞、名詞|暫停|停一下，等等再繼續。|Pause the game for a second.|把遊戲暫停一下。|pauses,paused,pausing
+pay|pe|動詞|付錢|買東西時給錢。|The customer pays ten coins.|客人付了十個金幣。|pays,paid:過去式、過去分詞,paying
+phone|fon|名詞|手機；電話|隨身帶著、可以上網和打電話的裝置。|I play this game on my phone.|我用手機玩這個遊戲。|phones
+pick|pɪk|動詞|挑選|和 choose 意思差不多，比較口語。|Pick a level and start.|選一個級別就開始。|picks,picked,picking
+picture|ˈpɪktʃɚ|名詞|圖片；照片|畫出來或拍出來的影像。|Press the picture to see the word.|按圖片看單字。|pictures
+place|ples|名詞、動詞|地方；放置|指位置；當動詞是「放在某處」。|The place matters.|位置很重要。|places,placed,placing
+plan|plæn|名詞、動詞|計畫|事先想好要怎麼做。|A good plan needs time.|好的計畫需要時間。|plans,planned,planning
+play|ple|動詞、名詞|玩；播放|進行一場遊戲。|Do you want to play again?|你想再玩一次嗎？|plays,played,playing
+player|ˈpleɚ|名詞|玩家|玩遊戲的人。|A good player looks at every order.|好的玩家會看每一張訂單。|players
+please|pliz|副詞|請|禮貌地請別人做事時用。|Please try again.|請再試一次。|
+ply|plaɪ|名詞|一步|資料表用語：一天裡的第幾個動作。|This day has 90 plies.|這一天有 90 步。|plies
+point|pɔɪnt|名詞、動詞|點；重點；指著|一個位置，或想說的重點。|Point at the crate.|指著那個貨箱。|points
+position|pəˈzɪʃən|名詞|局面；位置|某個時刻所有東西的樣子。|The engine studied many positions.|引擎研究過很多局面。|positions
+possible|ˈpɑsəbəl|形容詞|可能的|有機會發生或做到。|It tries many possible days.|它會嘗試很多種可能的日子。|
+practice|ˈpræktɪs|名詞、動詞|練習|一次又一次地做，讓自己進步。|Practice makes you better.|練習會讓你進步。|practices,practiced,practicing
+press|prɛs|動詞|按；壓|用手指按下去。|Press and hold the word.|長按這個字。|presses,pressed,pressing
+price|praɪs|名詞|價錢|買一樣東西要付多少錢。|What is the price of the squid?|魷魚的價錢是多少？|prices
+progress|ˈprɑgrɛs|名詞|進度；進步|往目標前進了多少。|Your progress is saved.|你的進度已經存好了。|
+punctual|ˈpʌŋktʃuəl|形容詞|準時的|不遲到。遊戲裡是第 6 級鄰居的名字。|Good workers are punctual.|好的員工都很準時。|
+put|pʊt|動詞|放|把東西擺到某處。三態同形。|Put the spice on the squid.|把香料用在魷魚上。|puts,putting
+puzzle|ˈpʌzəl|名詞|題目；謎題|要動腦才能解開的問題。|Solve the puzzle to open the stall.|解開題目才能擺攤。|puzzles
+question|ˈkwɛstʃən|名詞|問題|需要回答的句子。|Good question!|好問題！|questions
+quite|kwaɪt|副詞|相當；完全|not quite 是「不太對、還差一點」。|The tea is not quite ready.|茶還沒完全好。|
+random|ˈrændəm|形容詞|隨機的|沒有規則，猜不到是哪一個。|The crates are random.|貨箱給的東西是隨機的。|
+rating|ˈretɪŋ|名詞|評分|用數字表示有多好。|This stall has a high rating.|這個攤位的評分很高。|ratings
+reach|ritʃ|動詞|到達；達到|走到想去的地方或目標。|You reached level five.|你到達了第五級。|reaches,reached,reaching
+read|rid|動詞|閱讀|用眼睛看文字並理解。過去式也寫成 read，但唸成 [rɛd]。|Read the order again.|再讀一次訂單。|reads,reading
+ready|ˈrɛdi|形容詞|準備好的|可以開始了。|Are you ready to play?|你準備好要玩了嗎？|
+reason|ˈrizən|名詞|原因；理由|為什麼會這樣。|What is the reason for this move?|下這一手的理由是什麼？|reasons
+red|rɛd|形容詞、名詞|紅色的；紅色|快要離開的客人，數字會變紅色。|The red number means hurry.|紅色數字表示要快。|
+reload|riˈlod|動詞|重新載入|再載入一次。re- 是「再一次」的意思。|Reload the page.|重新載入這一頁。|reloads,reloaded,reloading
+remember|rɪˈmɛmbɚ|動詞|記得|沒有忘記。相反詞是 forget。|Remember to save the spice.|記得留著香料。|remembers,remembered
+reply|rɪˈplaɪ|名詞、動詞|回覆|對別人的話或動作作出回應。|He did not reply.|他沒有回覆。|replies,replied,replying
+request|rɪˈkwɛst|名詞、動詞|要求；請求|禮貌或正式地要某樣東西。|I have one request.|我有一個請求。|requests,requested
+result|rɪˈzʌlt|名詞|結果|最後發生的事。|The result was a draw.|結果是平手。|results
+return|rɪˈtɝn|動詞、名詞|返回；歸還|回來，或把東西還回去。|Two taps return to your stock.|兩次會還給你。|returns,returned,returning
+review|rɪˈvju|動詞、名詞|檢討；複習|做完後再看一遍，找出好的和不好的地方。|Review the day to find your mistakes.|檢討這一天，找出你的失誤。|reviews,reviewed,reviewing
+rice|raɪs|名詞|米；飯|亞洲人的主食。|A bowl of rice is on the table.|桌上有一碗飯。|
+rice ball|raɪs bɔl|名詞片語|飯糰|米食線的第 3 種。|A rice ball is easy to eat.|飯糰吃起來很方便。|rice balls:複數
+rice stand|raɪs stænd|名詞片語|飯攤|米食線的最後一種。|The rice stand sells lunch boxes.|飯攤有賣便當。|
+right|raɪt|形容詞、副詞、名詞|右邊；正確的；正好|可以指方向「右」，也可以指「對的」。|You chose the right crate.|你選對貨箱了。|
+rollout|ˈrolˌaʊt|名詞|試算|引擎用語：在腦中把一天試跑到最後。|Legend uses many rollouts.|傳奇會做很多次試算。|rollouts
+room|rum|名詞|空間；房間|不加 a 時常指「空間」。|There is no room on the table.|桌上沒有空間了。|rooms
+round|raʊnd|名詞|回合；一輪|重複進行的其中一次。|We played three rounds.|我們玩了三輪。|rounds
+row|ro|名詞|橫排；一列|表格上由左到右的一排。in a row 是「連續」。|I made three merges in a row.|我連續合成了三次。|rows
+rule|rul|名詞|規則|大家都要遵守的約定。|The rules are easy to learn.|規則很容易學。|rules
+run|rʌn|動詞、名詞|跑；經營|run a stall 是「經營攤位」；run out 是「用完」。|She runs a tea stand.|她經營一個茶攤。|runs,ran:過去式,running
+safari|səˈfɑri|專有名詞|Safari（蘋果的瀏覽器）|蘋果手機和電腦內建的瀏覽器。原意是到野外看動物的旅行。|Open this page in Safari.|用 Safari 打開這一頁。|
+sale|sel|名詞|銷售；賣價|動詞 sell 的名詞。|It is a good day for sales.|今天生意很好。|sales
+same|sem|形容詞、代名詞|相同的|沒有差別。前面常加 the。|Both stalls get the same crates.|兩個攤位拿到同樣的貨箱。|
+save|sev|動詞|儲存；拯救|把資料存起來，之後還能打開。|The game saves every move.|遊戲會儲存每一手。|saves,saved,saving
+school|skul|名詞|學校|學生上課的地方。|The school is near the market.|學校在夜市附近。|schools
+score|skɔr|名詞、動詞|比分；得分|比賽雙方的分數。|The score is two to one.|比分是二比一。|scores,scored,scoring
+seafood|ˈsiˌfud|名詞|海鮮|魚、蝦、螃蟹等海裡的食物。|He sells fresh seafood.|他賣新鮮的海鮮。|
+seafood stand|ˈsiˌfud stænd|名詞片語|海鮮攤|海鮮線的最後一種。|The seafood stand sells crabs.|海鮮攤有賣螃蟹。|
+second|ˈsɛkənd|名詞、形容詞|秒；第二的|時間單位，一分鐘有 60 秒；也指順序第二。|It takes a few seconds.|需要幾秒鐘。|seconds
+see|si|動詞|看見；明白|用眼睛看到，或理解。|Do you see the customer?|你看到那位客人了嗎？|sees,saw:過去式,seen:過去分詞,seeing
+seed|sid|名詞|種子|種在土裡會長成植物。電腦裡也指產生隨機數字的起點。|Two seeds make a sprout.|兩顆種子變成一株嫩芽。|seeds
+sell|sɛl|動詞|賣|把東西給人並收錢。相反詞是 buy。|I sell tea at the market.|我在夜市賣茶。|sells,sold:過去式、過去分詞,selling
+serious|ˈsɪriəs|形容詞|嚴重的；認真的|影響很大，不是小事。|That was a serious mistake.|那是嚴重的失誤。|
+serve|sɝv|動詞|端上；為……服務|把客人要的東西交給他。|Serve the customer who leaves first.|先交貨給最快要離開的客人。|serves,served,serving
+setting|ˈsɛtɪŋ|名詞|設定|可以依自己喜好調整的項目。|You can change this in the settings.|你可以在設定裡更改。|settings
+several|ˈsɛvrəl|限定詞|好幾個|比兩個多，但不是非常多。|He wants several things at once.|他一次要好幾樣東西。|
+share|ʃɛr|動詞|共用；分享|一起使用同一個東西。|Two orders share this line.|兩張訂單都用到這條線。|shares,shared,sharing
+shaved|ʃevd|形容詞|削成薄片的|shaved ice 是「剉冰」。|Shaved ice is good in summer.|夏天吃剉冰很棒。|
+shaved ice|ʃevd aɪs|名詞片語|剉冰|水果線的第 6 種。把冰削成細片，再加上水果和糖水。|We eat shaved ice in summer.|我們夏天吃剉冰。|
+she|ʃi|代名詞|她|指一個女生，當主詞用。|She likes bubble tea.|她喜歡珍珠奶茶。|her:受詞；她的
+shell|ʃɛl|名詞|貝殼；殼|海邊撿得到的硬殼。|I found a shell in the water.|我在水裡找到一個貝殼。|shells
+short|ʃɔrt|形容詞|短的|長度或時間不多。相反詞是 long。|This is a short lesson.|這是一堂短短的課。|shorter:比較級,shortest:最高級
+show|ʃo|動詞|顯示；給……看|讓別人看到。|Show me the answer.|給我看答案。|shows,showed,shown:過去分詞,showing
+shrimp|ʃrɪmp|名詞|蝦子|煮熟會變紅的小型海鮮。|Two shrimp make a crab.|兩隻蝦子合成一隻螃蟹。|
+side|saɪd|名詞|邊；一方|東西的左右兩邊，或比賽的其中一方。|The box is on the left side.|箱子在左邊。|sides
+sit|sɪt|動詞|坐；位於|東西在某個位置也可以用 sit。|The best point sits in the center.|最好的點在中央。|sits,sat:過去式、過去分詞,sitting
+six|sɪks|數詞|六|5 的下一個數字。|Six stones in a row also win.|六顆連成一排也算贏。|
+sixteen|sɪkˈstin|數詞|十六|15 的下一個數字。|A squid needs sixteen shells.|一隻魷魚需要十六個貝殼。|
+skill|skɪl|名詞|技巧；能力|練習後學會的本事。|Defense is an important skill.|防守是很重要的技巧。|skills
+skip|skɪp|動詞|跳過|不做這個，直接到下一個。|You can skip this step.|你可以跳過這一步。|skips,skipped,skipping
+sleep|slip|動詞、名詞|睡覺|閉上眼睛休息。|I sleep in the morning.|我早上睡覺。|sleeps,slept:過去式、過去分詞,sleeping
+sleepy|ˈslipi|形容詞|想睡的；愛睏的|很累、想睡覺。遊戲裡是第 1 級鄰居的名字。|I am sleepy at night.|我晚上會想睡。|
+small|smɔl|形容詞|小的|尺寸或程度不大。|He made a small mistake.|他犯了一個小失誤。|smaller:比較級
+so|so|連接詞、副詞|所以；如此|後面接結果。so that 是「為了讓」。|The table is full, so I sold the flour.|桌子滿了，所以我賣掉了麵粉。|
+soft|sɑft|形容詞|柔軟的|不硬，容易壓下去。|The dough is soft.|麵團很軟。|
+solution|səˈluʃən|名詞|解答；解決方法|動詞 solve 的名詞。|The solution takes four merges.|解答需要合成四次。|solutions
+solve|sɑlv|動詞|解開；解決|找出問題的答案。|Solve three puzzles.|解三題。|solves,solved,solving
+solver|ˈsɑlvɚ|名詞|解題程式|能算出題目答案的程式。|The solver checks every puzzle.|解題程式會檢查每一題。|solvers
+some|sʌm|限定詞、代名詞|一些|不確定的數量。|Some puzzles are easy.|有些題目很簡單。|
+something|ˈsʌmθɪŋ|代名詞|某個東西；某件事|不確定或不說明是什麼。|I want something sweet.|我想要甜的東西。|
+sound|saʊnd|名詞、動詞|聲音；聽起來|耳朵聽到的東西。|Turn the sound on.|把聲音打開。|sounds,sounded
+space|spes|名詞|空間；空格|還沒有放東西的地方。|Every item takes one space.|每樣東西占一格。|spaces
+speech|spitʃ|名詞|說話；演講|part of speech 是「詞性」。|Her speech was short.|她的演講很短。|
+spend|spɛnd|動詞|花（錢、時間）|把錢或時間用掉。|I spent two days on this level.|我花了兩天在這一級。|spends,spent:過去式、過去分詞,spending
+spice|spaɪs|名詞|香料|讓食物更有味道的東西。遊戲裡能代替任何東西合成。|Save the spice for a big item.|把香料留給大東西。|spices
+sprout|spraʊt|名詞|嫩芽|種子剛長出來的小植物。|The sprout becomes a flower.|嫩芽會變成花。|sprouts
+sqlite|ˌɛsˌkjuˈlaɪt|專有名詞|SQLite（一種資料庫）|很小、很常見的資料庫軟體，手機裡的許多 App 都用它。|The game keeps its data in SQLite.|這個遊戲把資料存在 SQLite 裡。|
+squid|skwɪd|名詞|魷魚|有很多觸手的海中動物。單複數同形。|Fried squid is my favorite.|炸魷魚是我的最愛。|
+stall|stɔl|名詞|攤位|市集裡賣東西的小店面。|Her stall is next to mine.|她的攤位在我旁邊。|stalls
+stand|stænd|名詞、動詞|攤子；站著|tea stand 是「茶攤」；當動詞是「站」。|There is a fruit stand on this street.|這條街上有一個水果攤。|stands,stood:過去式、過去分詞,standing
+start|stɑrt|動詞、名詞|開始|和 begin 意思相同。|Start with the first lesson.|從第一課開始。|starts,started,starting
+stay|ste|動詞|停留；保持|不離開，或維持原樣。|The new item stays there.|新的東西會留在那裡。|stays,stayed,staying
+steamed|stimd|形容詞|蒸的|用熱蒸氣煮熟的。|Steamed buns are soft.|蒸的包子很軟。|
+steamed bun|stimd bʌn|名詞片語|包子|麵食線的第 6 種。|This steamed bun is hot and soft.|這個包子又熱又軟。|steamed buns:複數
+step|stɛp|名詞|步驟；一步|完成一件事的其中一小段。|Take back one step.|收回一步。|steps
+still|stɪl|副詞、形容詞|仍然；不動的|到現在還沒改變。|You can still win.|你還是可以贏。|
+stock|stɑk|名詞|存貨；庫存|還能拿來用的數量。遊戲裡指還能點幾次貨箱。|I have ten taps in stock.|我還有十次可以點。|
+stone|ston|名詞|石頭|地上硬硬的小塊。|There is a stone in my bag.|我的袋子裡有一顆石頭。|stones
+stop|stɑp|動詞、名詞|停止；阻止|讓事情不再繼續。|Stop and look at the table.|停下來看看桌子。|stops,stopped,stopping
+store|stɔr|動詞、名詞|儲存；商店|把東西收好放著。|Your words are stored here.|你的單字存在這裡。|stores,stored,storing
+street|strit|名詞|街道|兩旁有房子或攤位的路。|This street is full of stalls.|這條街到處都是攤位。|streets
+strong|strɔŋ|形容詞|強的；有力的|實力好或效果大。|You had a strong day.|你今天表現很好。|stronger:比較級,strongest:最高級
+study|ˈstʌdi|動詞、名詞|研究；學習|花時間仔細看和想，好讓自己學會。|The apprentice studies your days.|學徒會研究你的日子。|studies,studied,studying
+such|sʌtʃ|限定詞|這樣的；如此的|指前面說過的那一種。|There is no such move.|沒有這樣的一手。|
+summer|ˈsʌmɚ|名詞|夏天|一年中最熱的季節。|Summer is very hot here.|這裡的夏天很熱。|
+sushi|ˈsuʃi|名詞|壽司|用醋飯和海鮮做的日本料理。|She made sushi for lunch.|她做了壽司當午餐。|
+sweet|swit|形容詞|甜的|像糖的味道。|Bubble tea is sweet.|珍珠奶茶很甜。|
+table|ˈtebəl|名詞|桌子；表格|你放商品的地方；資料庫裡存資料的地方也叫 table。|Your table has thirty free spaces.|你的桌子有三十個空格。|tables
+taiwan|ˌtaɪˈwɑn|專有名詞|台灣|以夜市和珍珠奶茶聞名的地方。|There are many night markets in Taiwan.|台灣有很多夜市。|
+take|tek|動詞|拿；占；花（時間）|用法很多：take a point 是「占住一點」，take turns 是「輪流」。|It takes a few seconds.|需要幾秒鐘。|takes,took:過去式,taken:過去分詞；已被占用的,taking
+takings|ˈtekɪŋz|名詞|營業收入|攤位一天賺到的錢，永遠用複數。|The takings were good today.|今天的收入很好。|
+tap|tæp|動詞、名詞|輕點|用手指很快地碰一下螢幕。|Tap the crate once.|點一下貨箱。|taps,tapped,tapping
+tea|ti|名詞|茶|用茶葉泡出來的飲料。|I drink tea every morning.|我每天早上喝茶。|teas
+tea bag|ti bæg|名詞片語|茶包|茶飲線的第 2 種。放進熱水就能泡茶。|Put the tea bag in the cup.|把茶包放進杯子裡。|tea bags:複數
+tea leaf|ti lif|名詞片語|茶葉|茶飲線的第 1 種。兩片茶葉合成一個茶包。|Drag one tea leaf onto the other.|把一片茶葉拖到另一片上。|tea leaves:複數
+tea stand|ti stænd|名詞片語|茶攤|茶飲線的最後一種。|The tea stand is open every night.|茶攤每天晚上都開。|
+teach|titʃ|動詞|教|幫別人學會。|The game teaches you step by step.|這個遊戲一步一步教你。|teaches,taught:過去式、過去分詞,teaching
+teapot|ˈtiˌpɑt|名詞|茶壺|泡茶、倒茶用的壺。|The teapot is hot.|茶壺很燙。|teapots
+ten|tɛn|數詞|十|遊戲一共有十級。|There are ten levels.|一共有十級。|
+than|ðæn|連接詞、介系詞|比|放在比較級後面，說明和誰比。|You earned more than Sleepy.|你賺得比愛睏多。|
+thank|θæŋk|動詞|感謝|thank you 是「謝謝你」。|Thank you for the tea.|謝謝你的茶。|thanks,thanked
+that|ðæt|代名詞、連接詞|那個；（引出子句）|指比較遠或剛提到的東西。|That is the best move.|那是最好的一手。|those:複數：那些
+the|ðə|冠詞|這個；那個（特定的）|指說話的雙方都知道的那一個。|The market is open.|夜市開了。|
+themselves|ðɛmˈsɛlvz|代名詞|他們自己|動作回到他們自己身上。|They taught themselves.|他們自己學會的。|
+then|ðɛn|副詞|然後；接著|說明下一步。|Look at the order, then tap.|先看訂單，然後再點。|
+there|ðɛr|副詞|那裡；（there is）有|there is、there are 表示「有」。|There is a crab in the box.|箱子裡有一隻螃蟹。|
+they|ðe|代名詞|他們；它們|指兩個以上的人或東西，當主詞用。|They work every night.|他們每天晚上都工作。|them:受詞,their:他們的
+thing|θɪŋ|名詞|東西；事情|任何物品或事情。|She sells many things.|她賣很多東西。|things
+think|θɪŋk|動詞|思考；認為|用腦袋想。|Think before you tap.|點之前先想一想。|thinks,thought:過去式、過去分詞,thinking
+third|θɝd|數詞、形容詞|第三的|順序在第二之後。|Solve the third puzzle.|解開第三題。|
+thirty|ˈθɝti|數詞|三十|3 乘 10。|She served thirty customers.|她服務了三十位客人。|
+this|ðɪs|代名詞、限定詞|這個|指離自己近的東西。|This is your move.|這是你的一手。|these:複數：這些
+three|θri|數詞|三|2 的下一個數字。|Solve three puzzles.|解三題。|threes
+thrifty|ˈθrɪfti|形容詞|節儉的|不浪費錢或東西。遊戲裡是第 7 級鄰居的名字。|My mother is thrifty.|我媽媽很節儉。|
+through|θru|介系詞、副詞|穿過；從頭到尾|go through 是「一個一個看過」。|It goes through your days.|它把你的日子一天一天看過。|
+tidy|ˈtaɪdi|形容詞、動詞|整齊的；整理|東西都放在該放的地方。遊戲裡是第 5 級鄰居的名字。|Her stall is tidy.|她的攤位很整齊。|
+tier|tir|名詞|等級；層級|一條線上的第幾級。|A crab is a tier three item.|螃蟹是第三級的東西。|tiers
+time|taɪm|名詞|時間；次數|in time 是「及時」，at a time 是「一次」。|I solved it three times.|我解了三次。|times
+title|ˈtaɪtəl|名詞|標題|書、文章或課程的名稱。|The title of this lesson is short.|這一課的標題很短。|titles
+to|tu|介系詞|到；往；（接動詞）去做|說明方向，或放在原形動詞前面。|I want to win.|我想要贏。|
+today|təˈde|副詞、名詞|今天|就是這一天。|I learned ten words today.|我今天學了十個字。|
+together|təˈgɛðɚ|副詞|一起；共同|兩個以上在同一時間或地方。|The two lines work together.|這兩條線互相配合。|
+too|tu|副詞|太；也|放在形容詞前是「太過」，放在句尾是「也」。|It is too late now.|現在太遲了。|
+tool|tul|名詞|工具|幫你做事的東西。|The knife is a useful tool.|刀子是有用的工具。|tools
+train|tren|動詞、名詞|訓練；火車|反覆練習讓能力變好；當名詞也指火車。|The engine trains every night.|引擎每天晚上都在訓練。|trains,trained
+training|ˈtrenɪŋ|名詞|訓練|為了變強而做的練習。|Good training takes time.|好的訓練需要時間。|
+translation|trænzˈleʃən|名詞|翻譯|把一種語言換成另一種語言。|Read the translation of the example.|看例句的翻譯。|translations
+try|traɪ|動詞、名詞|嘗試|試試看能不能做到。|Try to serve everyone.|試著交貨給每個人。|tries,tried,trying
+turn|tɝn|名詞、動詞|輪到的一次；轉變|your turn 是「換你」。turn into 是「變成」。|It is your turn.|換你了。|turns,turned,turning
+twice|twaɪs|副詞|兩次|two times 的意思。|Tap the crate twice.|點貨箱兩次。|
+two|tu|數詞|二|1 的下一個數字。|Two make one.|兩個變一個。|
+under|ˈʌndɚ|介系詞|在……下面|相反詞是 over 或 on。|The box is under the table.|箱子在桌子下面。|
+undo|ʌnˈdu|動詞、名詞|復原|把剛剛做的事取消。|You can undo the last step.|你可以取消上一步。|undos:資料表用的複數,undid:過去式,undone:過去分詞
+unknown|ʌnˈnon|形容詞|未知的|不知道是什麼。un- 是「不」的意思。|The answer is still unknown.|答案還不知道。|
+unlock|ʌnˈlɑk|動詞|解鎖；打開|把鎖住的東西打開。|Win to unlock the next level.|獲勝就能解鎖下一級。|unlocks,unlocked,unlocking
+until|ənˈtɪl|連接詞、介系詞|直到……為止|一直持續到某個時間點。|Keep attacking until you win.|一直進攻，直到你贏為止。|
+up|ʌp|副詞、介系詞|向上|往高的地方。move up 是「升級」，pick up 是「拿起來」。|Pick up the shell.|拿起貝殼。|
+use|juz|動詞、名詞|使用|拿來做某件事。當名詞時唸成 [jus]。|Use a hint if you need help.|需要幫忙時就用提示。|uses,used,using
+useful|ˈjusfəl|形容詞|有用的|能幫上忙。|This hint is useful.|這個提示很有用。|
+usually|ˈjuʒʊəli|副詞|通常|大部分的時候。|I usually drink tea.|我通常喝茶。|
+very|ˈvɛri|副詞|非常|放在形容詞或副詞前，加強程度。|This level is very hard.|這一級非常難。|
+vocabulary|voˈkæbjəˌlɛri|名詞|字彙；單字量|一個人會的所有單字。|This game helps your vocabulary.|這個遊戲能幫助你增加字彙。|
+wait|wet|動詞|等待|停下來等某人或某事。|Wait for your turn.|等輪到你。|waits,waited,waiting
+walk|wɔk|動詞、名詞|走路|用腳慢慢移動。walk away 是「走掉」。|We walk to the market.|我們走路去夜市。|walks,walked,walking
+want|wɑnt|動詞|想要|希望得到或做到。|I want to play again.|我想再玩一次。|wants,wanted
+wasm|ˈwɑzəm|縮寫|WebAssembly 的縮寫|一種讓程式在瀏覽器裡跑得很快的格式。|The wasm file is the game's engine.|這個 wasm 檔就是遊戲的引擎。|webassembly
+waste|west|動詞、名詞|浪費|沒有好好利用。|Do not waste your taps.|不要浪費你的次數。|wastes,wasted,wasting
+watch|wɑtʃ|動詞、名詞|觀看；手錶|注意看一段時間。|Watch the orders.|注意看訂單。|watches,watched,watching
+water|ˈwɔtɚ|名詞|水|可以喝的透明液體。|I need some water.|我需要一些水。|
+way|we|名詞|方法；路|做事的方式，或走的路。|There is a better way to win.|有更好的取勝方法。|ways
+we|wi|代名詞|我們|包含自己在內的一群人，當主詞用。|We learn from each other.|我們互相學習。|us:受詞,our:我們的
+weight|wet|名詞|權重；重量|平常指「重量」；在引擎裡是學習時調整的數字。|The engine keeps its skill in its weights.|引擎把本事存在權重裡。|weights
+what|wʌt|代名詞|什麼|用來問事物。|What is the best move here?|這裡最好的一手是什麼？|
+wheat|wit|名詞|小麥|可以磨成麵粉的穀物。|Flour comes from wheat.|麵粉來自小麥。|
+when|wɛn|連接詞、副詞|當……時；什麼時候|說明時間。|Tap when there is room.|有空位的時候再點。|
+where|wɛr|副詞、連接詞|哪裡；在……的地方|用來問或說明地點。|Where is the open end?|空的那一端在哪裡？|
+who|hu|代名詞|誰；……的人|用來問人。|Who plays first?|誰先下？|
+whole|hol|形容詞|整個的|全部，沒有少掉一部分。|She knows the whole market.|她熟悉整個夜市。|
+why|waɪ|副詞|為什麼|用來問理由。|Why did the customer leave?|客人為什麼走了？|
+wide|waɪd|形容詞|寬的|左右距離很大。名詞是 width。|This street is wide.|這條街很寬。|wider:比較級
+width|wɪdθ|名詞|寬度|形容詞是 wide。資料表裡指引擎一次比較幾種做法。|The width of the table is six spaces.|桌子的寬度是六格。|
+will|wɪl|助動詞|將會|說未來的事。|You will win next turn.|你下一手就會贏。|would:過去式；會
+win|wɪn|動詞、名詞|贏；勝利|在比賽中打敗對手。相反詞是 lose。|I want to win today.|我今天想贏。|wins,won:過去式、過去分詞
+winning|ˈwɪnɪŋ|形容詞、名詞|致勝的；獲勝|winning move 是「致勝的一手」。|Find the winning move.|找出致勝的一手。|
+with|wɪð|介系詞|和；用；帶有|說明一起、工具或具有的東西。|Cut the fish with a knife.|用刀子切魚。|
+without|wɪˈθaʊt|介系詞|沒有；不用|with 的相反。|Try to win without a hint.|試著不用提示就贏。|
+word|wɝd|名詞|單字；字|語言裡有意思的一個單位。|Press any word to look it up.|按任何一個字來查它。|words
+work|wɝk|動詞、名詞|工作；有效|計畫或東西「有用」也叫 work。|She works at a noodle stand.|她在麵攤工作。|works,worked,working
+worker|ˈwɝkɚ|名詞|工作的人；員工|在某處做事的人。|The worker opens the crate.|工人打開貨箱。|workers
+worth|wɝθ|形容詞|值得；有……的價值|後面接價值或動詞 ing。|This point is worth a look.|這一點值得看一看。|
+write|raɪt|動詞|寫|用筆或鍵盤把字記下來。|Write your name here.|在這裡寫你的名字。|writes,wrote:過去式,written:過去分詞,writing
+yet|jɛt|副詞|還（沒）；已經|用在否定句是「還沒」。|The tea is not ready yet.|茶還沒好。|
+you|ju|代名詞|你；你們|指聽你說話的人。|You are very good at this.|你很擅長這個。|your:你的,yours:你的（東西）
+zero|ˈzɪro|數詞|零|什麼都沒有的數字 0。|I have zero coins.|我有零個金幣。|

@@ -1,0 +1,8 @@
+build/
+market.db
+market.db-journal
+main
+main.dSYM/
+.vscode/
+.github/
+.DS_Store
