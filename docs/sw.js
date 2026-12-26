@@ -1,4 +1,4 @@
-const VERSION = "1";
+const VERSION = "2";
 const CACHE = "market-" + VERSION;
 const HEAVY = ["market.wasm?v=" + VERSION, "brain.db?v=" + VERSION, "lexend.woff2"];
 const LIGHT = ["./", "style.css", "app.js", "zh.js", "lookup.js", "art.js", "table.js", "worker.js", "manifest.webmanifest", "icon-180.png", "icon-512.png"];

@@ -6,6 +6,10 @@ You run a stall at a night market. Drag two of the same thing together to make t
 
 ![The Chinese edition, a day at the market, a word card and a review](screens.png)
 
+## Play now
+
+**Play now** on the first screen opens a day right away: no lessons, no puzzles. Win and the next neighbor is one tap away, or use **Pick a neighbor** to start next to any of the ten, up to Legend. These days are saved and can be reviewed, but they do not change your level on the street.
+
 ## The street
 
 There are ten stalls, one per level. Each one has three steps:

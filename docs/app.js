@@ -1,6 +1,6 @@
 "use strict";
 
-const VERSION = "1", APPRENTICE = 11;
+const VERSION = "2", APPRENTICE = 11;
 const $ = (s, el = document) => el.querySelector(s);
 const view = $("#view");
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -164,7 +164,8 @@ async function street(v, pick) {
   view.innerHTML = `<div class="weave" aria-hidden="true"></div><div class="street"><section class="intro"><div class="switch" role="group" aria-label="${T`Language`}"><button data-lang="zh" lang="zh-Hant" aria-pressed="${lang === "zh"}">中文版</button><button data-lang="en" lang="zh-Hant" aria-pressed="${lang === "en"}">英文學習版</button></div>
     <h1>${T`Merge Market`}</h1>
     <p class="measure">${finished ? T`You have earned more than every stall on the street. Legend is always ready for another day.` : T`Merge two into one, serve your customers, and earn more than the stall next door. You are at stall ${now.id} of 10, next to ${tr(now.name)}.`}</p>
-    <div class="row"><a class="button main" href="${s.unfinished ? `#day/${s.unfinished}` : finished ? "#open/10" : step.to}">${s.unfinished ? T`Go back to your stall` : finished ? T`Open next to Legend` : step.text}</a></div>
+    <div class="row">${s.unfinished ? `<a class="button main" href="#day/${s.unfinished}">${T`Go back to your stall`}</a>` : ""}<button class="${s.unfinished ? "" : "main"}" data-now="${s.next}">${T`Play now`}</button><a class="button" href="#pick">${T`Pick a neighbor`}</a><a class="button" href="${finished ? "#open/10" : step.to}">${finished ? T`Open next to Legend` : step.text}</a></div>
+    <p class="measure soft">${T`Play now skips the lessons and puts you next to ${tr(s.levels[s.next - 1].name)}.`}</p>
     ${lang === "en" ? '<p class="measure soft">Press and hold any word or picture to see what it means.<br><span lang="zh-Hant">長按任何英文單字或商品圖案，就會出現中文解釋和例句。</span></p>' : ""}</section>
     <div class="stack"><ol class="stalls"></ol><section class="sheet" id="apprentice"></section></div></div>`;
   $(".switch").addEventListener("click", e => { const b = e.target.closest("[data-lang]"); if (b && b.dataset.lang !== lang) useLanguage(b.dataset.lang); });
@@ -322,6 +323,13 @@ async function puzzle(v, id) {
   open();
 }
 
+async function pick(v) {
+  const s = await api("state");
+  if (!alive(v)) return;
+  view.innerHTML = `<div class="weave" aria-hidden="true"></div><div class="stack"><section class="intro"><h1>${T`Pick a neighbor`}</h1><p class="measure">${T`No lessons and no puzzles. These days do not change your level.`}</p><div class="row"><a class="button" href="#street">${T`Back to the street`}</a></div></section>
+    <section class="sheet"><ul class="steps">${s.levels.map(l => `<li class="step"><div><h3>${l.id}. ${tr(l.name)}</h3><p>${T`Usually earns about ${number(l.takings)} coins`}</p></div><button class="${l.id === s.next ? "main" : ""}" data-now="${l.id}">${T`Open`}</button></li>`).join("")}</ul></section></div>`;
+}
+
 async function openStall(v, level) {
   const s = await api("state");
   if (!alive(v)) return;
@@ -361,7 +369,8 @@ async function dayPage(v, id) {
     say.innerHTML = k ? `<span class="icon">${Art.item(k)}</span><span class="grow"><b>${named(k)}</b><small>${next}</small></span><button data-do="sell">${T`Sell for ${goods[k].sale}`}</button>` : `<span class="grow">${message}</span>`;
   }
   function buttons() {
-    q(".nav").innerHTML = d.ended ? `${d.won === 1 && !d.hints && !d.undos && d.level < 10 ? `<a class="button main" href="#street/${d.level + 1}">${T`Go to level ${d.level + 1}`}</a>` : d.level === APPRENTICE ? `<a class="button main" href="#study">${T`Let it study`}</a>` : ""}<a class="button" href="#open/${d.level}">${T`Another day`}</a><a class="button" href="#review/${d.id}">${T`Review the day`}</a>`
+    q(".nav").innerHTML = d.ended && d.free ? `${d.won === 1 && d.level < 10 ? `<button class="main" data-now="${d.level + 1}">${T`Next: ${tr(s.levels[d.level].name)}`}</button>` : ""}<button class="${d.won === 1 && d.level < 10 ? "" : "main"}" data-now="${d.level}">${T`Play again`}</button><a class="button" href="#review/${d.id}">${T`Review the day`}</a>`
+      : d.ended ? `${d.won === 1 && !d.hints && !d.undos && d.level < 10 ? `<a class="button main" href="#street/${d.level + 1}">${T`Go to level ${d.level + 1}`}</a>` : d.level === APPRENTICE ? `<a class="button main" href="#study">${T`Let it study`}</a>` : ""}<a class="button" href="#open/${d.level}">${T`Another day`}</a><a class="button" href="#review/${d.id}">${T`Review the day`}</a>`
       : d.over ? `<button disabled>${T`${foe} is still open`}</button>`
       : closing ? `<button class="main" data-do="finish">${T`Close the stall`}</button><button data-do="stay">${T`Stay open`}</button>`
       : d.stuck ? `<button class="main" data-do="finish">${T`Close the stall`}</button><button data-do="undo">${T`Take back`}</button>`
@@ -369,7 +378,7 @@ async function dayPage(v, id) {
   }
   function result() {
     const helped = d.hints || d.undos, gap = Math.abs(d.coins - d.neighbor.coins);
-    message = d.won === 2 ? T`Both stalls earned the same.` : d.won === 0 ? T`${foe} earned ${plural(gap, "more coin")} than you.` : d.level === APPRENTICE ? T`You earned ${plural(gap, "more coin")}. The apprentice can study this day now.` : helped ? T`You earned more, with help. Win once without hints or take-backs to move up.` : d.level === 10 ? T`You earned more than Legend. There is nobody above you here.` : T`You earned ${plural(gap, "more coin")}. Level ${d.level + 1} is open.`;
+    message = d.won === 2 ? T`Both stalls earned the same.` : d.won === 0 ? T`${foe} earned ${plural(gap, "more coin")} than you.` : d.level === APPRENTICE ? T`You earned ${plural(gap, "more coin")}. The apprentice can study this day now.` : d.free && d.level < 10 ? T`You earned ${plural(gap, "more coin")}.` : helped && !d.free ? T`You earned more, with help. Win once without hints or take-backs to move up.` : d.level === 10 ? T`You earned more than Legend. There is nobody above you here.` : T`You earned ${plural(gap, "more coin")}. Level ${d.level + 1} is open.`;
     tone = d.won === 1 ? " good" : d.won === 0 ? " bad" : "";
   }
   async function chase() {
@@ -670,7 +679,7 @@ async function useLanguage(to) {
   await route();
 }
 
-const pages = { street, lesson, puzzles, puzzle, open: openStall, day: dayPage, review, days, album, engine, watch, study, data, table, words };
+const pages = { street, pick, lesson, puzzles, puzzle, open: openStall, day: dayPage, review, days, album, engine, watch, study, data, table, words };
 const tabs = { days: "days", review: "days", album: "album", engine: "data", watch: "data", data: "data", table: "data", words: "words" };
 
 async function route() {
@@ -692,6 +701,12 @@ document.addEventListener("touchmove", e => {
   const area = e.target.closest(".flow, #card");
   if (!area || area.scrollHeight <= area.clientHeight) e.preventDefault();
 }, { passive: false });
+view.addEventListener("click", async e => {
+  const b = e.target.closest("[data-now]");
+  if (!b || b.disabled) return;
+  b.disabled = true;
+  try { const d = await api("new_day", { level: b.dataset.now, free: 1 }); location.hash = `#day/${d.id}`; } catch (err) { toast(err.message); b.disabled = false; }
+});
 window.addEventListener("hashchange", () => { scrollTo(0, 0); route(); });
 $(".loading").textContent = T`Setting up the stall`;
 drawNav();

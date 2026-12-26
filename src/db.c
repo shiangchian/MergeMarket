@@ -166,8 +166,14 @@ int brain_schema(DB *db) {
         " word TEXT PRIMARY KEY, sound TEXT, part TEXT, meaning TEXT, note TEXT, example TEXT, translation TEXT, forms TEXT);");
 }
 
+static int has_column(DB *db, const char *sql) {
+    Stmt *s = db_prepare(db, sql);
+    int found = db_step(s) && col_int(s, 0) > 0;
+    db_finish(s);
+    return found;
+}
 int player_schema(DB *db) {
-    return db_exec(db,
+    int ok = db_exec(db,
         "CREATE TABLE IF NOT EXISTS progress("
         " level INTEGER PRIMARY KEY, lesson INTEGER DEFAULT 0, wins INTEGER DEFAULT 0, losses INTEGER DEFAULT 0, passed_at TEXT);"
         "CREATE TABLE IF NOT EXISTS attempts("
@@ -176,7 +182,7 @@ int player_schema(DB *db) {
         "CREATE TABLE IF NOT EXISTS days("
         " id INTEGER PRIMARY KEY, level INTEGER, seed TEXT, coins INTEGER DEFAULT 0, neighbor INTEGER DEFAULT 0, won INTEGER,"
         " hints INTEGER DEFAULT 0, undos INTEGER DEFAULT 0, reviewed INTEGER DEFAULT 0, learned INTEGER DEFAULT 0,"
-        " started_at TEXT DEFAULT CURRENT_TIMESTAMP, ended_at TEXT);"
+        " started_at TEXT DEFAULT CURRENT_TIMESTAMP, ended_at TEXT, free INTEGER DEFAULT 0);"
         "CREATE TABLE IF NOT EXISTS actions("
         " day INTEGER REFERENCES days(id) ON DELETE CASCADE, who INTEGER, ply INTEGER, kind INTEGER, a INTEGER, b INTEGER,"
         " coins INTEGER, lost REAL, better TEXT, PRIMARY KEY(day, who, ply));"
@@ -186,6 +192,8 @@ int player_schema(DB *db) {
         " generation INTEGER PRIMARY KEY, days INTEGER, score REAL, weights BLOB, at TEXT DEFAULT CURRENT_TIMESTAMP);"
         "CREATE TABLE IF NOT EXISTS vocabulary("
         " word TEXT PRIMARY KEY, times INTEGER DEFAULT 1, at TEXT DEFAULT CURRENT_TIMESTAMP);");
+    if (!has_column(db, "SELECT count(*) FROM pragma_table_info('days') WHERE name = 'free'")) ok &= db_exec(db, "ALTER TABLE days ADD COLUMN free INTEGER DEFAULT 0");
+    return ok;
 }
 
 int db_attach(DB *db, const char *name, const char *path) {

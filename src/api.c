@@ -109,7 +109,7 @@ static const Net *apprentice_net(void) {
 
 typedef struct {
     long id;
-    int level, hints, undos, won, ended, plies, count;
+    int level, hints, undos, won, ended, free, plies, count;
     uint64_t seed;
     Day day;
     Action acts[LONG];
@@ -119,7 +119,7 @@ static Shift mine, theirs;
 static int load_shift(long id, int who, Shift *s) {
     if (s->id == id && id && !s->ended) return 1;
     memset(s, 0, sizeof *s);
-    Stmt *q = db_prepare(db, "SELECT level, seed, hints, undos, coalesce(won, -1), ended_at IS NOT NULL FROM days WHERE id = ?");
+    Stmt *q = db_prepare(db, "SELECT level, seed, hints, undos, coalesce(won, -1), ended_at IS NOT NULL, free FROM days WHERE id = ?");
     bind_int(q, 1, id);
     int ok = db_step(q);
     if (ok) {
@@ -129,6 +129,7 @@ static int load_shift(long id, int who, Shift *s) {
         s->undos = (int)col_int(q, 3);
         s->won = (int)col_int(q, 4);
         s->ended = (int)col_int(q, 5);
+        s->free = (int)col_int(q, 6);
     }
     db_finish(q);
     if (!ok) return 0;
@@ -168,7 +169,7 @@ static void put_day(const Day *d) {
     put("]");
 }
 static void put_shift(const Shift *s) {
-    put("{\"id\":%ld,\"hints\":%d,\"undos\":%d,\"won\":%d,\"ended\":%d,\"plies\":%d,", s->id, s->hints, s->undos, s->won, s->ended, s->plies);
+    put("{\"id\":%ld,\"hints\":%d,\"undos\":%d,\"won\":%d,\"ended\":%d,\"free\":%d,\"plies\":%d,", s->id, s->hints, s->undos, s->won, s->ended, s->free, s->plies);
     put_day(&s->day);
     put(",\"neighbor\":{\"coins\":%d,\"taps\":%d,\"served\":%d,\"over\":%d}}", theirs.day.coins, theirs.day.taps, theirs.day.served, theirs.day.over);
 }
@@ -182,10 +183,11 @@ static void settle(void) {
     int won = mine.day.coins > theirs.day.coins ? 1 : mine.day.coins == theirs.day.coins ? 2 : 0;
     mine.won = theirs.won = won;
     run("UPDATE days SET coins = ?, neighbor = ?, won = ?, ended_at = CURRENT_TIMESTAMP WHERE id = ?", 4, (long)mine.day.coins, (long)theirs.day.coins, (long)won, mine.id);
+    mine.ended = 1;
+    if (mine.free) return;
     if (won == 1) run("UPDATE progress SET wins = wins + 1 WHERE level = ?", 1, (long)mine.level);
     if (won == 0) run("UPDATE progress SET losses = losses + 1 WHERE level = ?", 1, (long)mine.level);
     if (won == 1 && !assisted(&mine)) run("UPDATE progress SET passed_at = coalesce(passed_at, CURRENT_TIMESTAMP) WHERE level = ?", 1, (long)mine.level);
-    mine.ended = 1;
 }
 
 static void state(void) {
@@ -210,7 +212,9 @@ static void state(void) {
         open = passed;
     }
     db_finish(s);
-    put("],\"current\":%d,\"unfinished\":%ld", current, ask("SELECT id FROM days WHERE ended_at IS NULL ORDER BY id DESC LIMIT 1", 0));
+    put("],\"current\":%d,\"next\":%ld,\"unfinished\":%ld", current,
+        ask("SELECT coalesce((SELECT min(level + (won = 1), 10) FROM days WHERE free = 1 AND ended_at IS NOT NULL ORDER BY id DESC LIMIT 1), ?)", 1, (long)current),
+        ask("SELECT id FROM days WHERE ended_at IS NULL ORDER BY id DESC LIMIT 1", 0));
     put(",\"apprentice\":{\"generation\":%ld,\"wins\":%ld,\"losses\":%ld,\"waiting\":%ld}}",
         ask("SELECT coalesce(max(generation), 0) FROM apprentice", 0), ask("SELECT count(*) FROM days WHERE level = 11 AND won = 1", 0),
         ask("SELECT count(*) FROM days WHERE level = 11 AND won = 0", 0), ask("SELECT count(*) FROM days WHERE level = 11 AND learned = 0 AND ended_at IS NOT NULL", 0));
@@ -330,18 +334,19 @@ static void puzzle_hint(void) {
 }
 
 static void new_day(void) {
-    int level = (int)num("level", 1);
+    int level = (int)num("level", 1), direct = num("free", 0) == 1 && level <= LEVELS;
     if (level < 1 || level > APPRENTICE) { fail("Pick a level first."); return; }
-    if (!unlocked(level)) { fail("Beat the level below to unlock this one."); return; }
-    if (level <= LEVELS && !ask("SELECT lesson FROM progress WHERE level = ?", 1, (long)level)) { fail("Finish the lesson first."); return; }
-    if (level <= LEVELS && ask("SELECT count(DISTINCT puzzle) FROM attempts WHERE level = ? AND ok = 1", 1, (long)level) < NEED_PUZZLES) { fail("Solve three puzzles first."); return; }
+    if (!direct && !unlocked(level)) { fail("Beat the level below to unlock this one."); return; }
+    if (!direct && level <= LEVELS && !ask("SELECT lesson FROM progress WHERE level = ?", 1, (long)level)) { fail("Finish the lesson first."); return; }
+    if (!direct && level <= LEVELS && ask("SELECT count(DISTINCT puzzle) FROM attempts WHERE level = ? AND ok = 1", 1, (long)level) < NEED_PUZZLES) { fail("Solve three puzzles first."); return; }
     run("DELETE FROM days WHERE ended_at IS NULL", 0);
     run("DELETE FROM actions WHERE day NOT IN (SELECT id FROM days ORDER BY id DESC LIMIT 60)", 0);
     char seed[32];
     snprintf(seed, sizeof seed, "%llu", (unsigned long long)rng_next(&entropy));
-    Stmt *s = db_prepare(db, "INSERT INTO days(level, seed) VALUES(?,?)");
+    Stmt *s = db_prepare(db, "INSERT INTO days(level, seed, free) VALUES(?,?,?)");
     bind_int(s, 1, level);
     bind_text(s, 2, seed);
+    bind_int(s, 3, direct);
     db_step(s);
     db_finish(s);
     dirty = 1;
